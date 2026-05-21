@@ -75,14 +75,14 @@ function safeZipEntryName(name) {
 }
 
 async function createBatchZip(items) {
-  const { default: archiver } = await import("archiver");
+  const { ZipArchive } = await import("archiver");
   const batchId = crypto.randomUUID();
   const zipName = `tinyimage_${batchId}.zip`;
   const zipPath = path.join(zipDir, zipName);
 
   await new Promise((resolve, reject) => {
     const output = createWriteStream(zipPath);
-    const archive = archiver("zip", { zlib: { level: 9 } });
+    const archive = new ZipArchive({ zlib: { level: 9 } });
 
     output.on("close", resolve);
     output.on("error", reject);
