@@ -1,0 +1,19 @@
+{
+  "name": "tinyimage",
+  "version": "1.0.0",
+  "description": "TinyPNG-style no-login image compressor website for global users",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^8.0.0",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "sharp": "^0.34.5"
+  }
+}

@@ -1,0 +1,61 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TinyImage | Free Online Image Compressor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="brand">TinyImage</div>
+      <div class="tag">No sign-up. Unlimited quick compress.</div>
+    </header>
+
+    <main class="hero-wrap">
+      <section class="hero">
+        <h1>Smart image compression for global teams</h1>
+        <p>Drop your PNG, JPG, or WEBP files and shrink them instantly in your browser workflow.</p>
+
+        <div id="dropzone" class="dropzone">
+          <input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden />
+          <p>Drag & drop images here</p>
+          <button id="chooseBtn" type="button">Choose Images</button>
+          <small>Up to 20 files, 15MB each</small>
+        </div>
+
+        <div class="controls">
+          <label>
+            Quality
+            <input id="qualityInput" type="range" min="40" max="95" value="80" />
+            <span id="qualityValue">80</span>
+          </label>
+          <label>
+            Output format
+            <select id="formatInput">
+              <option value="webp">WEBP</option>
+              <option value="jpeg">JPG</option>
+              <option value="png">PNG</option>
+            </select>
+          </label>
+          <button id="compressBtn" type="button" disabled>Compress</button>
+        </div>
+      </section>
+
+      <section class="result-card">
+        <h2>Results</h2>
+        <ul id="resultList"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Site usage count: <strong id="usageCount">0</strong></p>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+
